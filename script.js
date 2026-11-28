@@ -10,7 +10,7 @@ function esperar(ms) {
 }
 
 // Efeito de digitação
-async function digitarLento(texto, classe = "", velocidade = 90, pausa = 1800) {
+async function digitarLento(texto, classe = "", velocidade = 60, pausa = 1800) {
     const linha = document.createElement("p");
 
     if (classe) {
@@ -75,7 +75,7 @@ async function executar(comando) {
                 await digitarLento("[ACCESSING SECRET FILE...]", "yellow", 100);
                 await digitarLento("Localizando arquivo: marianna.txt", "green");
                 await digitarLento("Abrindo arquivo secreto...", "green", 100, 2500);
-                await digitarLento("Alguém acha sua presença muito especial. ♡", "pink", 120, 3500);
+                await digitarLento("vtmnc sua alcolatra fumante.", "pink", 120, 3500);
                 break;
 
             case "67":
@@ -88,10 +88,9 @@ async function executar(comando) {
 
             case "joke":
                 const piadas = [
-                    "Por que o computador foi ao médico? Porque estava com vírus KKKKK.",
-                    "Qual é o animal mais hacker? O mouse. 🐭",
-                    "Erro 404: graça não encontrada.",
-                    "Você não é Wi-Fi, mas chamou minha atenção."
+                    "Por que o computador foi ao médico? Porque estava com vírus KKKKKKKKKKKKKKKKDESCULPA.",
+                    "Qual é o animal mais estranho do mundo? ronei. 🐭",
+                    "Erro 404: FALTA 67.",
                 ];
 
                 await digitarLento(
@@ -104,8 +103,8 @@ async function executar(comando) {
 
             case "whoami":
                 await digitarLento("Consultando identidade...", "green");
-                await digitarLento("Usuária identificada: MARIANNA", "yellow");
-                await digitarLento("Cargo: CEO de apertar botões sem saber.");
+                await digitarLento("Usuária identificada: MARIANNA COM 2 N", "yellow");
+                await digitarLento("Cargo: farmadora de aura6767.");
                 await digitarLento("Nível de perigo: 67%", "green");
                 break;
 
