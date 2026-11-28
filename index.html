@@ -1,0 +1,52 @@
+
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SIXSEVEN TERMINAL</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="terminal">
+
+        <header>
+            <div class="lights">
+                <span></span><span></span><span></span>
+            </div>
+            <p>sixseven@kali: ~</p>
+            <span class="status">● ONLINE</span>
+        </header>
+
+        <main>
+            <div class="logo">
+                <pre>
+   _____ ________  __
+  / ___//  _/ __ \/ /
+  \__ \ / // / / / /
+ ___/ // // /_/ / /___
+/____/___/_____/_____/
+                </pre>
+                <p>SIXSEVEN OPERATING SYSTEM</p>
+            </div>
+
+            <div id="terminal-output">
+                <p class="green">[ SYSTEM BOOTED SUCCESSFULLY ]</p>
+                <p>Welcome, guest.</p>
+                <p>Digite <span class="yellow">help</span> para ver os comandos.</p>
+                <br>
+            </div>
+
+            <div class="command-line">
+                <span class="green">guest@sixseven:~$</span>
+                <input id="command" type="text" placeholder="Digite um comando..." autocomplete="off">
+            </div>
+
+            <p class="footer">SIXSEVEN OS v6.7 | ALL SYSTEMS NORMAL</p>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,151 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #030604;
+    color: #c9d6cc;
+    font-family: Consolas, monospace;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 15px;
+}
+
+.terminal {
+    width: 100%;
+    max-width: 850px;
+    min-height: 580px;
+    background: #080d09;
+    border: 1px solid #1c713c;
+    box-shadow: 0 0 35px #00ff3320;
+    border-radius: 9px;
+    overflow: hidden;
+}
+
+header {
+    height: 42px;
+    background: #121a14;
+    display: flex;
+    align-items: center;
+    padding: 0 15px;
+    gap: 15px;
+    border-bottom: 1px solid #1c713c;
+}
+
+header p {
+    font-size: 12px;
+    color: #aaa;
+}
+
+.lights {
+    display: flex;
+    gap: 6px;
+}
+
+.lights span {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background: #e45c5c;
+}
+
+.lights span:nth-child(2) {
+    background: #e6c34c;
+}
+
+.lights span:nth-child(3) {
+    background: #45ce72;
+}
+
+.status {
+    margin-left: auto;
+    font-size: 10px;
+    color: #39ff79;
+}
+
+main {
+    padding: 25px;
+}
+
+.logo {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.logo pre {
+    color: #39ff79;
+    font-size: clamp(8px, 2vw, 15px);
+    line-height: 1.2;
+    text-shadow: 0 0 12px #39ff79;
+}
+
+.logo p {
+    color: #72917b;
+    font-size: 10px;
+    letter-spacing: 4px;
+    margin-top: 10px;
+}
+
+#terminal-output {
+    height: 280px;
+    overflow-y: auto;
+    font-size: 13px;
+    line-height: 1.8;
+    overflow-wrap: anywhere;
+}
+
+.green {
+    color: #39ff79;
+}
+
+.yellow {
+    color: #e9d46a;
+}
+
+.pink {
+    color: #ff83c5;
+}
+
+.command-line {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    border-top: 1px solid #183a25;
+    padding-top: 15px;
+}
+
+.command-line span {
+    white-space: nowrap;
+    font-size: 12px;
+}
+
+input {
+    flex: 1;
+    min-width: 0;
+    background: transparent;
+    border: none;
+    outline: none;
+    color: #39ff79;
+    font-family: inherit;
+    font-size: 14px;
+}
+
+.footer {
+    margin-top: 30px;
+    font-size: 9px;
+    color: #506657;
+    text-align: center;
+}
+
+#terminal-output::-webkit-scrollbar {
+    width: 5px;
+}
+
+#terminal-output::-webkit-scrollbar-thumb {
+    background: #245b35;
+}
